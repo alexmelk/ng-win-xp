@@ -16,7 +16,10 @@ export class WinampComponent {
       initialTracks: [
         <Track>{
           blob: await fetch(
-            '../../assets/tracks/Scorpions_-_Send_Me_An_Angel_47852025.mp3'
+            new URL(
+              'assets/tracks/Scorpions_-_Send_Me_An_Angel_47852025.mp3',
+              document.baseURI
+            ).href
           ).then((r) => r.blob()),
         },
       ],

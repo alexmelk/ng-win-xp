@@ -1,8 +1,8 @@
-[<img alt="Deployed with FTP Deploy Action" src="https://img.shields.io/badge/Deployed With-FTP DEPLOY ACTION-%3CCOLOR%3E?style=for-the-badge&color=2b9348">](https://github.com/SamKirkland/FTP-Deploy-Action)
+[<img alt="Deployed with GitHub Pages" src="https://img.shields.io/badge/Deployed%20With-GitHub%20Pages-2255ee?style=for-the-badge&logo=githubpages&color=2b9348">](https://github.com/actions/deploy-pages)
 
-<img alt="Deployed with FTP Deploy Action" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
+<img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
 
 
 # ng-win-xp
 Windows XP UI with Angular  
-[Demo](https://ng-win-xp.alexmelk.ru)
+[Demo](https://alexmelk.github.io/ng-win-xp/)
